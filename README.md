@@ -21,23 +21,7 @@
 
 ## 本地開發 (Local Development)
 
-### 方法一：使用專案提供的伺服器腳本 (推薦)
-
-在專案根目錄執行：
-
-```bash
-python server.py
-```
-
-或指定端口：
-
-```bash
-python server.py 8000
-```
-
-然後打開瀏覽器訪問 `http://localhost:8000`（會自動載入 index.html）
-
-### 方法二：使用 Python 內建伺服器
+### 方法一：使用 Python 內建伺服器（推薦）
 
 在專案根目錄執行：
 
